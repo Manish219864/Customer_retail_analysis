@@ -4,9 +4,9 @@
 To compare the performance of multiple Machine Learning algorithms using a customer retail dataset.
 
 ## Dataset Features
+- Country
 - Quantity
 - UnitPrice
-- Country
 
 ## Machine Learning Models
 1. Logistic Regression
